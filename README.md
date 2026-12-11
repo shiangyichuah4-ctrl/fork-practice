@@ -1,2 +1,4 @@
-# fork-practice
-Practice repo for learning forks and pull requests
+# Fork Practice
+
+Fork this repo, add a greeting line to README.md on a branch, then open a pull request back to the original.
+
